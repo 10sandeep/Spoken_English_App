@@ -1,0 +1,22 @@
+[
+  { "id": 1, "english": "Apple", "odia": "ସେବ", "category": "Fruits" },
+  { "id": 2, "english": "Water", "odia": "ପାଣି", "category": "Nature" },
+  { "id": 3, "english": "Book", "odia": "ପୁସ୍ତକ", "category": "Objects" },
+  { "id": 4, "english": "House", "odia": "ଘର", "category": "Places" },
+  { "id": 5, "english": "Sun", "odia": "ସୂର୍ଯ୍ୟ", "category": "Nature" },
+  { "id": 6, "english": "Moon", "odia": "ଚନ୍ଦ୍ର", "category": "Nature" },
+  { "id": 7, "english": "Dog", "odia": "କୁକୁର", "category": "Animals" },
+  { "id": 8, "english": "Cat", "odia": "ବିଲେଇ", "category": "Animals" },
+  { "id": 9, "english": "Rice", "odia": "ଭାତ", "category": "Food" },
+  { "id": 10, "english": "Mango", "odia": "ଆମ୍ବ", "category": "Fruits" },
+  { "id": 11, "english": "School", "odia": "ବିଦ୍ୟାଳୟ", "category": "Places" },
+  { "id": 12, "english": "Mother", "odia": "ମା", "category": "Family" },
+  { "id": 13, "english": "Father", "odia": "ବାପା", "category": "Family" },
+  { "id": 14, "english": "Friend", "odia": "ବନ୍ଧୁ", "category": "People" },
+  { "id": 15, "english": "Flower", "odia": "ଫୁଲ", "category": "Nature" },
+  { "id": 16, "english": "Tree", "odia": "ଗଛ", "category": "Nature" },
+  { "id": 17, "english": "Bread", "odia": "ରୁଟି", "category": "Food" },
+  { "id": 18, "english": "Milk", "odia": "କ୍ଷୀର", "category": "Food" },
+  { "id": 19, "english": "Sky", "odia": "ଆକାଶ", "category": "Nature" },
+  { "id": 20, "english": "River", "odia": "ନଦୀ", "category": "Nature" }
+]

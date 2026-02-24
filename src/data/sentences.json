@@ -1,0 +1,12 @@
+[
+  { "id": 1, "english": "How are you?", "odia": "ତୁମେ କେମିତି ଅଛ?" },
+  { "id": 2, "english": "What is your name?", "odia": "ତୁମ ନାମ କଣ?" },
+  { "id": 3, "english": "Good morning!", "odia": "ସୁପ୍ରଭାତ!" },
+  { "id": 4, "english": "Thank you very much.", "odia": "ବହୁତ ଧନ୍ୟବାଦ।" },
+  { "id": 5, "english": "I am learning English.", "odia": "ମୁଁ ଇଂରାଜୀ ଶିଖୁଛି।" },
+  { "id": 6, "english": "Where do you live?", "odia": "ତୁମେ କୁଆଡ଼େ ରୁହ?" },
+  { "id": 7, "english": "I am fine, thank you.", "odia": "ମୁଁ ଭଲ ଅଛି, ଧନ୍ୟବାଦ।" },
+  { "id": 8, "english": "Please help me.", "odia": "ଦୟାକରି ମୋତେ ସାହାଯ୍ୟ କର।" },
+  { "id": 9, "english": "What time is it?", "odia": "ଏବେ କେତେ ବେଳ?" },
+  { "id": 10, "english": "I love Odisha.", "odia": "ମୁଁ ଓଡ଼ିଶାକୁ ଭଲ ପାଏ।" }
+]
